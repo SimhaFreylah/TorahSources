@@ -439,7 +439,7 @@ function getParams() {
        ├── 02_shemot/
        ├── 03_vayikra/
        ├── 04_bemidbar/
-       └── 05_devarim/
+       └──05_devarim/
 
    Например:
 
